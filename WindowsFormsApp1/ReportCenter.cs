@@ -251,7 +251,7 @@ namespace WindowsFormsApp1
             table.Columns.Add("Paid (EGP)", typeof(decimal));
             table.Columns.Add("Unpaid (EGP)", typeof(decimal));
 
-            foreach (PatientReportRow r in report.Rows) { table.Rows.Add(r); }
+            foreach (PatientReportRow r in report.Rows) 
             {
                 table.Rows.Add(r.PatientId, r.Name, r.Phone, r.Age,
                     r.TotalAppointments, r.ScheduledAppointments, r.DoneAppointments, r.CancelledAppointments,
